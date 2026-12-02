@@ -2,13 +2,13 @@ class IgnitionAT83 < Formula
   desc "Unlimited Platform for SCADA and so much more"
   homepage "https://inductiveautomation.com/"
   os, arch, sha = if OS.mac?
-    ["macOs", "aarch64-64", "a4bf3e4607b7cb147f2249ce0793048cad22ff563517194522088f8eae2bbc00"]
+    ["macOs", "aarch64-64", "5e85ad0498cba2128ed3e20de129aa984461df8e7203d8560dfa0800bd2325c8"]
   else
-    ["linux", "x86-64", "1ee34e1e82acc696b4382ecabb5b723a90d898a8fe0c7f37737567e89c94fc81"]
+    ["linux", "x86-64", "c63c55ae77ae21f6e73ef5f8db296dadd3bc6fca085c6d35d7b79c5607e043b1"]
   end
-  url "https://releases.inductiveautomation.com/release/8.3.10/20261006-1109/Ignition-#{os}-#{arch}-8.3.10.zip",
+  url "https://releases.inductiveautomation.com/release/8.3.11/20261130-1702/Ignition-#{os}-#{arch}-8.3.11.zip",
       referer: "https://inductiveautomation.com/"
-  version "8.3.10"
+  version "8.3.11"
   sha256 sha
   license :cannot_represent
 
